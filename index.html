@@ -3,24 +3,238 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мой тест дизайна</title>
-  <style>
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      max-width: 640px;
-      margin: 40px auto;
-      padding: 0 16px;
-      line-height: 1.6;
-      color: #333;
-    }
-    h1 {
-      color: #1a5276;
-    }
-  </style>
+  <title>Лепта Радости — подарите радость на Рождество</title>
+  <meta name="description" content="Выберите подарок для подопечного и подарите ему праздник. Мы покупаем подарок на WB или Ozon, а волонтёры вручают его лично.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Мой тест дизайна</h1>
-  <p>Это простой одностраничный документ, созданный для проверки дизайна. Здесь можно разместить заголовок, основной текст и любые другие элементы страницы.</p>
-  <p>Второй абзац демонстрирует, как выглядит обычный текст: шрифт, межстрочный интервал и общая компоновка страницы. Эту страницу легко открыть в браузере и быстро оценить результат.</p>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">
+        <span class="star">✦</span>
+        Лепта Радости
+      </a>
+      <nav>
+        <ul class="header-nav">
+          <li><a href="#gifts">Подарки</a></li>
+          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#how">Как это работает</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Герой -->
+  <section class="hero">
+    <div class="star-row">✦ ✦ ✦ ✦ ✦</div>
+    <h1>Лепта Радости на Рождество</h1>
+    <p class="subtitle">Собираем подарки для наших подопечных</p>
+  </section>
+
+  <div class="container">
+
+    <!-- Срочный счётчик -->
+    <div class="urgent">
+      <div class="urgent-inner">
+        <span class="icon">🎁</span>
+        <p class="text">До 31 декабря осталось подарить <b>47</b> подарков</p>
+      </div>
+    </div>
+
+    <!-- Карточки подарков -->
+    <section class="section" id="gifts">
+      <div class="section-head">
+        <span class="kicker">Выберите подарок</span>
+        <h2>Кому подарим радость</h2>
+      </div>
+
+      <div class="gifts-grid">
+
+        <!-- Карточка 1 -->
+        <article class="gift-card">
+          <div class="gift-photo" style="background: linear-gradient(135deg, #2e5978, #5b8db1);">
+            <span class="tag">Самый ожидаемый</span>
+            <span>🧸</span>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Вера, 7 лет</h3>
+            <p class="gift-story">Вера лежит в больнице и мечтает о мягком мишке, с которым можно обниматься во время процедур.</p>
+            <div class="gift-meta">
+              <span class="gift-price">1 290 ₽<small>плюшевый мишка</small></span>
+              <button class="btn-gift" type="button">Подарить</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article class="gift-card">
+          <div class="gift-photo" style="background: linear-gradient(135deg, #b05a4a, #d98e7e);">
+            <span class="tag">Тёплый подарок</span>
+            <span>🧦</span>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Николай Петрович, 78 лет</h3>
+            <p class="gift-story">Живёт один, зимы боятся его ноги — нужны тёплые шерстяные носки и плед.</p>
+            <div class="gift-meta">
+              <span class="gift-price">990 ₽<small>носки и плед</small></span>
+              <button class="btn-gift" type="button">Подарить</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article class="gift-card">
+          <div class="gift-photo" style="background: linear-gradient(135deg, #4a7b5e, #7fb394);">
+            <span class="tag">Семейный подарок</span>
+            <span>📚</span>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Семья Соколовых</h3>
+            <p class="gift-story">В многодетной семье трое школьников — им нужны канцтовары и книги для учёбы.</p>
+            <div class="gift-meta">
+              <span class="gift-price">1 850 ₽<small>набор для учёбы</small></span>
+              <button class="btn-gift" type="button">Подарить</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Карточка 4 -->
+        <article class="gift-card">
+          <div class="gift-photo" style="background: linear-gradient(135deg, #7a5c8e, #ab90c4);">
+            <span class="tag">Полезный подарок</span>
+            <span>🍲</span>
+          </div>
+          <div class="gift-body">
+            <h3 class="gift-name">Мария Ивановна, 83 года</h3>
+            <p class="gift-story">Мечтает приготовить праздничный ужин — нужны продукты к праздничному столу.</p>
+            <div class="gift-meta">
+              <span class="gift-price">1 490 ₽<small>продуктовый набор</small></span>
+              <button class="btn-gift" type="button">Подарить</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="center-btn">
+        <a class="btn-outline" href="#gifts">Смотреть все подарки</a>
+      </div>
+    </section>
+
+    <!-- Социальное доказательство -->
+    <section class="social-proof">
+      <div class="big-number">128</div>
+      <p class="big-label">Уже подарено подарков</p>
+      <div class="avatars">
+        <span class="avatar">🙂</span>
+        <span class="avatar">😊</span>
+        <span class="avatar">😍</span>
+        <span class="avatar">🥰</span>
+        <span class="avatar">😇</span>
+      </div>
+      <p class="proof-note">Наши волонтёры передают каждый подарок лично и публикуют фотоотчёты</p>
+    </section>
+
+    <!-- FAQ (ближе к кнопке) -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <span class="kicker">Вопросы и ответы</span>
+        <h2>Частые вопросы</h2>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            А если цена изменится?
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>Цена указана ориентировочно. Мы покупаем подарок на Wildberries или Ozon: если стоимость изменилась, просто доплатите разницу — или выберите другой подарок в каталоге.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Как я узнаю, что подарок дошёл?
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>После вручения вы получите фотоотчёт: волонтёры публикуют фотографии с поздравлений на нашем сайте и в соцсетях.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Кто вручает подарок?
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>Наши волонтёры передают подарки лично — с поздравлениями и вниманием, которого так ждут подопечные.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Можно ли подарить что-то своё?
+            <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">
+            <p>Да! Напишите нам через форму на странице «Контакты» — подскажем, что сейчас нужнее всего и как передать подарок.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как это работает (3 шага, язык дарителя) -->
+    <section class="section" id="how">
+      <div class="section-head">
+        <span class="kicker">Просто и прозрачно</span>
+        <h2>Как это работает</h2>
+      </div>
+
+      <div class="how-steps">
+        <div class="how-step">
+          <span class="num">1</span>
+          <h3>Выбираете подарок</h3>
+          <p>Находите в каталоге того, кому хотите подарить радость, и нажимаете «Подарить».</p>
+          <span class="arrow">→</span>
+        </div>
+        <div class="how-step">
+          <span class="num">2</span>
+          <h3>Мы покупаем на WB / Ozon</h3>
+          <p>Оплачиваете заказ — мы покупаем подарок на Wildberries или Ozon и забираем его в пункте выдачи.</p>
+          <span class="arrow">→</span>
+        </div>
+        <div class="how-step">
+          <span class="num">3</span>
+          <h3>Волонтёры вручают лично</h3>
+          <p>Наши волонтёры приезжают к подопечному и дарят подарок с поздравлением.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="logo"><span class="star">✦</span> Лепта Радости</div>
+    <p>Спасибо, что дарите радость! Вопросы — на странице «Контакты».</p>
+  </footer>
+
+  <script>
+    // FAQ-аккордеон
+    document.querySelectorAll('.faq-q').forEach(function (q) {
+      q.addEventListener('click', function () {
+        var item = q.closest('.faq-item');
+        var wasOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(function (i) {
+          i.classList.remove('open');
+        });
+        if (!wasOpen) item.classList.add('open');
+      });
+    });
+  </script>
 </body>
 </html>
